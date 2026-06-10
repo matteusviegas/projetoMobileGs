@@ -99,6 +99,13 @@ const Index = () => {
             </View>
 
             <Text style={styles.sectionTitle}>Suas Fazendas</Text>
+
+            <TouchableOpacity
+              style={styles.createButton}
+              onPress={() => router.push("/nova-fazenda")}
+            >
+              <Text style={styles.createButtonText}>Criar fazenda</Text>
+            </TouchableOpacity>
           </View>
         )}
         ListEmptyComponent={() => (

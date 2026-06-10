@@ -28,15 +28,25 @@ const Profile = () => {
     router.replace("/login");
   };
 
-  const handleDeleteAccount = () => {
+  const handleDeleteAccount = async () => {
     Alert.alert("Excluir conta", "Tem certeza que deseja excluir sua conta?", [
       { text: "Cancelar", style: "cancel" },
       {
         text: "Excluir",
         style: "destructive",
-        onPress: () => {
-          deleteUser();
-          router.replace("/login");
+        onPress: async () => {
+          try {
+            await deleteUser();
+            logout();
+            router.push("/login");
+          } catch (error) {
+            Alert.alert(
+              "Erro",
+              error instanceof Error
+                ? error.message
+                : "Ocorreu um erro inesperado.",
+            );
+          }
         },
       },
     ]);

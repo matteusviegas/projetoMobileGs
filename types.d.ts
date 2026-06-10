@@ -61,3 +61,9 @@ interface LoginUserDTO {
   email: string;
   password: string;
 }
+
+interface CreateFarmDTO {
+  name: string;
+  totalArea: number;
+  cityId: number;
+}

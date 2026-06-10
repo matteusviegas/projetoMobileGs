@@ -6,6 +6,7 @@ const AuthLayout = () => {
   const { loading, user } = useContext(AuthContext);
 
   useEffect(() => {
+    console.log("Validando user", user);
     if (!loading && user) {
       router.replace("/");
     }

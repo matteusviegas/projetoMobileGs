@@ -234,3 +234,56 @@ export const deleteUser = async () => {
     throw new Error("Ocorreu um erro inesperado.");
   }
 };
+
+export const loadCities = async () => {
+  const response = await fetch(`${API_URL}/cities`);
+  return await response.json();
+};
+
+export const createFarm = async (payload: CreateFarmDTO) => {
+  try {
+    const token = await AsyncStorage.getItem("jwt_token");
+
+    if (!token) {
+      throw new Error("Usuário não autenticado.");
+    }
+
+    console.log(payload.cityId);
+
+    const response = await fetch(`${API_URL}/farms`, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${token}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        name: payload.name,
+        latitude: -23.55052,
+        longitude: -46.633308,
+        totalArea: payload.totalArea,
+        cityId: 3,
+        status: "A",
+      }),
+    });
+
+    if (response.status === 403) {
+      throw new Error("Acesso negado.");
+    }
+
+    if (response.status >= 500) {
+      throw new Error("Erro interno do servidor.");
+    }
+
+    if (!response.ok) {
+      throw new Error("Não foi possível cadastrar a fazenda.");
+    }
+
+    return await response.json();
+  } catch (error) {
+    if (error instanceof Error) {
+      throw error;
+    }
+
+    throw new Error("Ocorreu um erro inesperado.");
+  }
+};
