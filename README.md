@@ -1,50 +1,26 @@
-# Welcome to your Expo app 👋
+# AgroSat API
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## AgroSat
 
-## Get started
+O AgroSat é uma plataforma de monitoramento agrícola inteligente que combina dados de satélites, sensores de campo e inteligência artificial para auxiliar produtores rurais na tomada de decisão.
 
-1. Install dependencies
+A solução permite acompanhar condições climáticas, monitorar plantações, identificar riscos, emitir alertas preventivos e gerar recomendações automatizadas para aumentar a produtividade e reduzir perdas causadas por eventos climáticos adversos.
 
-   ```bash
-   npm install
-   ```
+Esta API é responsável por fornecer todos os recursos necessários para o gerenciamento de usuários, fazendas, plantações, dados climáticos e recomendações inteligentes da plataforma.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## Apresentação
 
-In the output, you'll find options to open the app in a
+Vídeo de Demonstração:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+https://youtu.be/Nh7_yoJFl5A
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## Integrantes
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- RM561089 Sulamita
+- RM561090 Matteus Viegas
+- RM560914 Lucas
+- RM560169 Antonio

@@ -1,9 +1,9 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { jwtDecode } from "jwt-decode";
 
-// const API_URL = "http://192.168.0.196:8080/api";
+const API_URL = "http://192.168.0.196:8080/api";
 
-const API_URL = "https://agrosat-rm560169.azurewebsites.net/api";
+// const API_URL = "https://agrosat-rm560169.azurewebsites.net/api";
 
 export type UpdateUserDTO = {
   name: string;
