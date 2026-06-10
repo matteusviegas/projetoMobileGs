@@ -1,10 +1,17 @@
 import AuthProvider from "@/contexts/AuthContext";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Stack } from "expo-router";
 
-export default function RootLayout() {
+const RootLayout = () => {
+  const queryClient = new QueryClient();
+
   return (
-    <AuthProvider>
-      <Stack screenOptions={{ headerShown: false }} />
-    </AuthProvider>
+    <QueryClientProvider client={queryClient}>
+      <AuthProvider>
+        <Stack screenOptions={{ headerShown: false }} />
+      </AuthProvider>
+    </QueryClientProvider>
   );
-}
+};
+
+export default RootLayout;

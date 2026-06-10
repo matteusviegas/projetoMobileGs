@@ -45,6 +45,7 @@ interface MyTextInputProps {
   errorMessage?: string;
   keyboardType?: KeyboardTypeOptions;
   secureTextEntry?: boolean;
+  editable?: boolean;
   autoCapitalize?: "none" | "sentences" | "words" | "characters";
 }
 

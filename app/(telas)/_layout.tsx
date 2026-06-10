@@ -1,5 +1,5 @@
 import { AuthContext } from "@/contexts/AuthContext";
-import { router, Tabs } from "expo-router";
+import { router, Slot } from "expo-router";
 import { useContext, useEffect } from "react";
 
 const TabsLayout = () => {
@@ -11,7 +11,7 @@ const TabsLayout = () => {
     }
   }, [loading, user]);
 
-  return <Tabs screenOptions={{ headerShown: false }} />;
+  return <Slot screenOptions={{ headerShown: false }} />;
 };
 
 export default TabsLayout;

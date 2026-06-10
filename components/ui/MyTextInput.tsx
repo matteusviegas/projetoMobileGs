@@ -8,6 +8,7 @@ const MyTextInput = ({
   errorMessage,
   keyboardType = "default",
   secureTextEntry = false,
+  editable = true,
   autoCapitalize = "sentences",
 }: MyTextInputProps) => {
   return (
@@ -15,13 +16,17 @@ const MyTextInput = ({
       <Text style={styles.label}>{label}</Text>
 
       <TextInput
-        style={[styles.input, errorMessage ? styles.inputError : null]}
+        style={[
+          styles.input,
+          !editable && styles.readOnlyInput,
+          errorMessage && styles.inputError,
+        ]}
         placeholder={placeholder}
-        placeholderTextColor="#999"
         value={value}
         onChangeText={onChangeText}
-        keyboardType={keyboardType}
+        editable={editable}
         secureTextEntry={secureTextEntry}
+        keyboardType={keyboardType}
         autoCapitalize={autoCapitalize}
       />
 
@@ -32,25 +37,30 @@ const MyTextInput = ({
 
 const styles = StyleSheet.create({
   container: {
-    marginBottom: 16,
+    gap: 6,
   },
 
   label: {
-    color: "#FF7A00",
-    fontSize: 16,
+    fontSize: 14,
     fontWeight: "600",
-    marginBottom: 6,
+    color: "#666",
   },
 
   input: {
-    backgroundColor: "#FFFFFF",
     borderWidth: 1,
     borderColor: "#FF7A00",
     borderRadius: 8,
     paddingHorizontal: 12,
-    paddingVertical: 10,
+    paddingVertical: 12,
+    backgroundColor: "#FFF",
     fontSize: 16,
-    color: "#333333",
+  },
+
+  readOnlyInput: {
+    borderWidth: 1,
+    borderColor: "transparent",
+    backgroundColor: "#F5F5F5",
+    color: "#222",
   },
 
   inputError: {
@@ -60,7 +70,6 @@ const styles = StyleSheet.create({
   errorMessage: {
     color: "#E53935",
     fontSize: 12,
-    marginTop: 4,
   },
 });
 
